@@ -1,0 +1,5 @@
+LOOCV Results
+Accuracy:  0.8462
+Precision: 0.8466
+Recall:    0.8462
+F1-Score:  0.8457
